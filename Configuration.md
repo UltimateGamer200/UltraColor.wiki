@@ -53,6 +53,7 @@ Chat_Color_Items:
   Italic_Format: GREEN_CARPET
   Underline_Format: GREEN_CARPET
   Strikethrough_Format: GREEN_CARPET
+  Reset_Format: GUNPOWDER
 
 # Configure what items you want to display for Name Colors in the Name Color Selection Menu.
 Name_Color_Items:
@@ -77,6 +78,7 @@ Name_Color_Items:
   Italic_Format: GREEN_CARPET
   Underline_Format: GREEN_CARPET
   Strikethrough_Format: GREEN_CARPET
+  Reset_Format: GUNPOWDER
 
 # Configure what items you want to display for Gradient Colors in the Gradient Color Selection Menu.
 Gradient_Color_Items:
@@ -92,6 +94,20 @@ Other:
   # Enable or Disable the back button in GUI menus
   Back_Button_Enable: true
 
+  # Enable or Disable nicknames. Note that this requires a server reboot when changed to take effect as this will remove some commands.
+  Nicknames_Enable: true
+
+  # Purges current nicknames IF `Nicknames_Enable` is set to `false`. This option just requires a plugin reload.
+  # NICKNAMES WILL PURGE FOR NICKED PLAYERS WHEN THEY NEXT TIME LOG IN WHEN THIS OPTION IS ACTIVE. CHANGE THIS WITH CAUTION!
+  Purge_Nicknames: false
+
+  # The maximum amount of characters there can be in a nickname. If this limit is changed, previous nicknames that don't meet
+  # the new character limit won't be purged.
+  Nickname_Character_Limit: 20
+
+  # The item displayed for the hex color button in /color GUI.
+  Hex_Color_Item: FLOWER_POT
+
   # The item displayed for the back button in GUI menus
   Back_Button_Item: BARRIER
 
@@ -105,13 +121,15 @@ Other:
 Color_Settings:
   Name_Colors: true
   Chat_Colors: true
+
   # Should we allow name rainbow colors?
-  # THIS OPTION IS HIGHLY RECOMMENDED TO BE DISABLED IF YOU PLAN TO USE THE PLACEHOLDERAPI
-  # INTEGRATION SYSTEM IN CHAT FOR RAINBOW COLORS SINCE THEY DON'T FUNCTION WELL TOGETHER!
   Name_Rainbow_Colors: true
   Chat_Rainbow_Colors: true # Very similar to the above option.
-  Hex_Colors: true # ONLY WORKS ON 1.16+ AND REQUIRES A REBOOT ON CHANGE!
-  Gradient_Colors: true # ONLY WORKS ON 1.16+ AND REQUIRES A REBOOT ON CHANGE!
+  Chat_Hex_Colors: true # ONLY WORKS ON 1.16+ AND REQUIRES A REBOOT ON CHANGE!
+  Name_Hex_Colors: true # SIMILAR TO OPTION ABOVE!
+
+  Name_Gradient_Colors: true # ONLY WORKS ON 1.16+ AND REQUIRES A REBOOT ON CHANGE!
+  Chat_Gradient_Colors: true # SIMILAR TO THE OPTION ABOVE!
   Chat_Fill_Button: GRAY_STAINED_GLASS_PANE
   Chat_Color_Button: INK_SAC # The chat color item to display in the main color selection GUI.
   Name_Fill_Button: GRAY_STAINED_GLASS_PANE
@@ -181,7 +199,7 @@ Database:
   Database: "ucolor_database"
   User: "ucolor_database"
   Pass: "uC0l0rbyUltIm@tI0n"
-  # When a player goes inactive, how many days do we wait before we purge their data?
+  # When a player goes inactive, how many days do we wait since their data was last updated before we purge it?
   Expiry_Days: 120
 
 Other_Prefixes:
@@ -205,6 +223,7 @@ Command_Aliases: [ ultracolor, ucolor ]
 # This option is useful in case another chat plugin overrides UltraColor.
 # Higher means the event will be executed later, monitor is the highest.
 # Supported values: LOWEST, LOW, NORMAL, HIGH, HIGHEST, MONITOR
+# To know what each priority means, refer to this https://hub.spigotmc.org/javadocs/spigot/org/bukkit/event/EventPriority.html
 # DO NOT USE THE RELOAD COMMAND WHEN CHANGED! REBOOT YOUR SERVER!
 Chat_Listener_Priority: NORMAL
 
