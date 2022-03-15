@@ -19,7 +19,7 @@ This is the main configuration for the plugin. You can modify these to your liki
 
 Check here every once in a while, as I try to update the default settings here when changes are made.
 
-**Default Settings (as of v1.4.3):**
+**Default Settings (as of v1.5.5):**
 ```#
 # _   _ _ _             _____       _
 #| | | | | |           /  __ \     | |
