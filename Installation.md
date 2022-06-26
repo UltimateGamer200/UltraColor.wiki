@@ -3,7 +3,7 @@ The installation process is simple.
 # Requirements:
 Before installing the plugin, have a look at these requirements. These are there for the plugin to install and work successfully:
 
-* Spigot/Paper between versions 1.8 - 1.18.2
+* Spigot/Paper between versions 1.8 - 1.19
 * Any chat format plugin (such as ChatControl, DeluxeChat, or EssentialsXChat)
 * Vault (https://www.spigotmc.org/resources/vault.34315/)
 * NashornPlus plugin if you're using Java 15+ and an mc version older than 1.16. (you can download the plugin [here](https://bitbucket.org/kangarko/nashornplus/downloads/)!)
